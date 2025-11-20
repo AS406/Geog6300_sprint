@@ -1,0 +1,29 @@
+```{r}
+#install.packages('tidytuesdayR')
+#install.packages('rnaturalearth')
+
+library(tidytuesdayR)
+library(rnaturalearth)
+library(tidyverse)
+library(sf)
+library(dplyr)
+library(tmap)
+
+tuesdata <- tidytuesdayR::tt_load('2025-10-21')
+
+historic_station_met <- readr::read_csv('https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2025/2025-10-21/historic_station_met.csv')
+station_meta <- readr::read_csv('https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2025/2025-10-21/station_meta.csv')
+
+scottish_munros = readr::read_csv("https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2025/2025-08-19/scottish_munros.csv")
+
+```
+```{r}
+
+
+
+```
+
+
+```{r}
+
+```
